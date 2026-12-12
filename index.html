@@ -82,6 +82,54 @@ h1,h2,h3{font-family:"Poppins",sans-serif}
 .identity strong{color:#fff}
 .identity .verse{font-family:"Poppins",sans-serif;font-size:19px;line-height:1.5;color:#fff;margin:0 0 12px}
 
+/* CONTEXT — stronger together / opposition / wider toolbox */
+.lede{font-size:17.5px;color:var(--muted);max-width:820px;margin:0 0 22px}
+.lede strong{color:var(--ink)}
+.strands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:760px){.strands{grid-template-columns:minmax(0,1fr)}}
+.strand{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow-sm)}
+.strand h3{margin:0 0 8px;font-size:17px;font-weight:600;color:var(--blue)}
+@media (prefers-color-scheme: dark){.strand h3{color:var(--cyan)}}
+.strand p{margin:0;color:var(--muted);font-size:15px}
+.strand strong{color:var(--ink)}
+.refs{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.ref{font-family:"Poppins",sans-serif;font-size:12px;font-weight:600;color:var(--pine);background:#E3EFEA;border-radius:999px;padding:5px 11px}
+@media (prefers-color-scheme: dark){.ref{color:#BFE3D6;background:#1E3A34}}
+.pullquote{background:var(--pine);color:#fff;border-radius:24px;padding:30px 32px;margin:22px 0 0}
+.pullquote p{font-family:"Poppins",sans-serif;font-size:clamp(18px,2.6vw,22px);line-height:1.5;margin:0;max-width:860px}
+.pullquote .ref{background:rgba(255,255,255,.16);color:#fff;margin-top:16px;display:inline-block}
+.enemy{background:#2A1710;color:#F3E6DE;border-radius:28px;padding:40px 34px;margin:44px auto 0}
+@media(max-width:640px){.enemy{padding:30px 20px;border-radius:22px}}
+.enemy h2{color:#F5B98A;margin-top:0}
+.enemy .sub{color:#DCC4B4}
+.enemy .lede{color:#EAD9CE}
+.enemy .lede strong{color:#fff}
+.moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.moves{grid-template-columns:minmax(0,1fr)}}
+.move{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px}
+.move h3{margin:0 0 6px;font-size:16px;font-weight:600;color:#fff}
+.move p{margin:0;font-size:14.5px;color:#E3CFC2}
+.move .ref{background:rgba(253,185,19,.16);color:#FFD97A}
+.hold{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+@media(max-width:760px){.hold{grid-template-columns:minmax(0,1fr)}}
+.hold .h{background:#FFF3D1;color:#4A3800;border-radius:18px;padding:20px}
+.hold .h b{font-family:"Poppins",sans-serif;display:block;margin-bottom:6px;font-size:15.5px}
+.hold .h span{font-size:14.5px}
+.hold .ref{background:rgba(74,56,0,.12);color:#4A3800}
+.toolgroups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+@media(max-width:900px){.toolgroups{grid-template-columns:minmax(0,1fr)}}
+.toolgroup{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow-sm)}
+.toolgroup>h3{margin:0 0 4px;font-size:17px;font-weight:600;color:var(--blue)}
+@media (prefers-color-scheme: dark){.toolgroup>h3{color:var(--cyan)}}
+.toolgroup>.tg-sub{margin:0 0 16px;font-size:14px;color:var(--muted)}
+.tool{padding:13px 0;border-top:1px solid var(--line)}
+.tool:first-of-type{border-top:none;padding-top:2px}
+.tool b{font-family:"Poppins",sans-serif;font-size:15px;display:block;margin-bottom:3px}
+.tool span{font-size:14.5px;color:var(--muted)}
+.tool .tag{display:inline-block;font-family:"Poppins",sans-serif;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--pill-ink);background:var(--pill-bg);border-radius:999px;padding:3px 9px;margin-top:8px}
+.synthesis{margin:22px 0 0;font-size:16px;color:var(--muted);max-width:880px}
+.synthesis strong{color:var(--ink)}
+
 /* PATHWAY */
 .pathway{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
 .path-btn{border:2px solid var(--blue);background:var(--surface);color:var(--blue);border-radius:999px;padding:10px 18px;font-family:"Poppins",sans-serif;font-weight:600;font-size:13.5px;letter-spacing:.03em;cursor:pointer;display:inline-flex;align-items:center;gap:9px;min-height:48px;text-align:left}
@@ -168,8 +216,10 @@ footer .grace-logo{height:80px}
     <p class="lead">A proposed separate stream within the Marrieds Ministry for marriages where trust has been deeply broken — where ordinary mentoring is not the right first step, and where people need pastoral care, honest support and time before rebuilding can begin.</p>
     <p class="for">Prepared for <strong>Doug, Meg, Katja and Sandy</strong> to consider together. Please keep it within that circle for now.</p>
     <nav class="jump" aria-label="On this page">
+      <a href="#stronger">Stronger together</a>
+      <a href="#opposition">The opposition</a>
       <a href="#pathway">The pathway</a>
-      <a href="#roles">Mentor roles</a>
+      <a href="#toolbox">The wider toolbox</a>
       <a href="#guardrails">Guardrails</a>
       <a href="#decisions">Decisions for us</a>
     </nav>
@@ -193,6 +243,99 @@ footer .grace-logo{height:80px}
       </div>
     </div>
   </section>
+
+  <section class="section" id="stronger" aria-labelledby="stronger-h">
+    <h2 id="stronger-h">Why marriages are stronger together, rooted in Christ</h2>
+    <p class="lede">Marriage was never designed to rest on two people&rsquo;s feelings, strength or compatibility alone. Husband and wife are stronger together when both are rooted in Christ, because <strong>the marriage is no longer asked to carry the full weight of two people&rsquo;s identity, security and happiness</strong> — it draws life from a source deeper than itself.</p>
+    <div class="strands">
+      <div class="strand">
+        <h3>Identity received, not extracted</h3>
+        <p>Rooted in Christ, neither spouse has to be the other&rsquo;s saviour, judge or source of worth. Identity is <strong>received from Christ</strong> before it is expressed in the marriage, so husband and wife can love freely rather than demanding that the other prove they matter. The fruit a marriage needs — patience, kindness, faithfulness, self-control — grows from abiding in Him, not from determination alone.</p>
+        <div class="refs"><span class="ref">&ldquo;Rooted and built up in him&rdquo; — Colossians 2:6&ndash;7</span><span class="ref">&ldquo;Apart from me you can do nothing&rdquo; — John 15:5</span></div>
+      </div>
+      <div class="strand">
+        <h3>A covenant, not a contract</h3>
+        <p>Marriage is a <strong>one-flesh covenant</strong> made before God, not an arrangement renegotiated whenever affection, health, money or circumstances change. A contract asks, &ldquo;What am I receiving?&rdquo; A covenant asks, &ldquo;What have I promised, and how will I remain faithful?&rdquo; Feelings rise and fall; covenant outlasts them.</p>
+        <div class="refs"><span class="ref">&ldquo;They shall become one flesh&rdquo; — Genesis 2:24</span><span class="ref">&ldquo;Your companion and your wife by covenant&rdquo; — Malachi 2:14</span></div>
+      </div>
+      <div class="strand">
+        <h3>Power reshaped by the cross</h3>
+        <p>Christlike love is sacrificial rather than self-protective, and it is mutual. Rooted in Christ, marriage stops being a contest for control: the question moves from <strong>&ldquo;How do I win?&rdquo;</strong> to <strong>&ldquo;How do I lay down my life for you?&rdquo;</strong> Pride, preference and self-protection are set aside for the good of the other.</p>
+        <div class="refs"><span class="ref">&ldquo;Submitting to one another&rdquo; — Ephesians 5:21</span><span class="ref">&ldquo;Christ loved the church and gave himself up for her&rdquo; — Ephesians 5:25</span></div>
+      </div>
+      <div class="strand">
+        <h3>Grace for failure and repair</h3>
+        <p>Rootedness does not prevent sin, disappointment or conflict — it means failure is not the final word. Because both spouses have received grace, they can extend it: <strong>repentance and forgiveness have somewhere to go</strong>. Confession breaks secrecy, and prayer brings hidden wounds into Christ&rsquo;s light instead of leaving each person alone with shame. Forgiveness never pretends harm did not matter, nor removes consequences, boundaries or the need for change.</p>
+        <div class="refs"><span class="ref">&ldquo;As the Lord has forgiven you, so you also must forgive&rdquo; — Colossians 3:13</span><span class="ref">&ldquo;Confess&hellip; and pray for one another, that you may be healed&rdquo; — James 5:16</span></div>
+      </div>
+      <div class="strand">
+        <h3>Two people, one direction</h3>
+        <p>A rooted couple are not only looking at each other, measuring what each is receiving — they stand <strong>side by side, facing the same direction</strong>. Prayer, Scripture, service and a shared mission give the marriage purpose beyond comfort or romance, and pull them together rather than into competition.</p>
+        <div class="refs"><span class="ref">&ldquo;Do two walk together, unless they have agreed to meet?&rdquo; — Amos 3:3</span><span class="ref">&ldquo;As for me and my house, we will serve the Lord&rdquo; — Joshua 24:15</span></div>
+      </div>
+      <div class="strand">
+        <h3>Held by a wider body, with hope</h3>
+        <p>Two are stronger than one — but the <strong>third strand</strong> makes the cord harder to break. Christ holds the couple when their own strength is not enough, and He ordinarily does so through His people: mentors, friends and church community carrying what two people cannot carry alone. Hope survives damage, because the future rests on Christ&rsquo;s faithfulness, not only on the couple&rsquo;s performance.</p>
+        <div class="refs"><span class="ref">&ldquo;A threefold cord is not quickly broken&rdquo; — Ecclesiastes 4:9&ndash;12</span></div>
+      </div>
+    </div>
+    <div class="pullquote">
+      <p>Being rooted in Christ does not prevent storms. Rain, floods and winds still come — it means the marriage has a foundation deeper than the storm.</p>
+      <span class="ref">The house on the rock stood — Matthew 7:24&ndash;25</span>
+    </div>
+  </section>
+
+  <div class="enemy" id="opposition">
+    <section aria-labelledby="opposition-h">
+      <h2 id="opposition-h">The opposition: Satan&rsquo;s role and strategy</h2>
+      <p class="lede">Satan understands what a covenant marriage displays: Christ&rsquo;s love for His church, a one-flesh union, children raised in faith, hospitality, reconciliation and witness. So he seeks to weaken, divide and, if possible, destroy it. He does not create every marital problem — <strong>he exploits weakness, wounds, selfishness and secrecy</strong>, and tries to turn ordinary conflict into division and destruction. He rarely announces destruction; he works quietly, through deception, accusation, temptation and division.</p>
+      <div class="moves">
+        <div class="move">
+          <h3>He deceives</h3>
+          <p>He distorts truth and encourages spouses to believe lies about God, themselves and each other: &ldquo;Your spouse will never change.&rdquo; &ldquo;This secret is harmless.&rdquo; &ldquo;God cannot restore what has happened.&rdquo; Once believed, a lie governs behaviour — suspicion replaces trust, contempt replaces honour, secrecy replaces intimacy.</p>
+          <div class="refs"><span class="ref">&ldquo;A liar, and the father of lies&rdquo; — John 8:44</span></div>
+        </div>
+        <div class="move">
+          <h3>He accuses</h3>
+          <p>He magnifies failure and keeps past sins alive even after repentance and forgiveness, so shame continues to rule. Conviction from the Holy Spirit leads towards repentance and restoration; accusation drives people towards hiding, defensiveness and despair.</p>
+          <div class="refs"><span class="ref">&ldquo;The accuser of our brothers&rdquo; — Revelation 12:10</span></div>
+        </div>
+        <div class="move">
+          <h3>He divides</h3>
+          <p>God joins husband and wife as one flesh; Satan works to make them see one another as the enemy — magnifying differences, distorting motives and turning disagreements into battles for victory. A rooted couple learns to stand together against the real enemy rather than turning their weapons on each other.</p>
+          <div class="refs"><span class="ref">&ldquo;We do not wrestle against flesh and blood&rdquo; — Ephesians 6:12</span></div>
+        </div>
+        <div class="move">
+          <h3>He tempts through vulnerability</h3>
+          <p>He exploits loneliness, exhaustion, unmet needs, sexual temptation and emotional distance — which is why Paul warns couples about prolonged deprivation. Temptation grows where secrecy and isolation develop, so honesty, boundaries, accountability and early help are spiritual protections, not signs of weakness.</p>
+          <div class="refs"><span class="ref">&ldquo;So that Satan may not tempt you&rdquo; — 1 Corinthians 7:5</span></div>
+        </div>
+        <div class="move">
+          <h3>He exploits anger</h3>
+          <p>Unresolved anger gives him access to the relationship. Resentment rehearses injuries, hardens the heart and eventually produces contempt. Repenting quickly, rather than defending sin, closes the door anger opens.</p>
+          <div class="refs"><span class="ref">&ldquo;Give no opportunity to the devil&rdquo; — Ephesians 4:26&ndash;27</span></div>
+        </div>
+        <div class="move">
+          <h3>He exploits unforgiveness</h3>
+          <p>Unforgiveness gives him leverage, because the injured person stays bound to the injury. Forgiveness does not excuse wrongdoing — but it breaks bitterness&rsquo;s authority over the future.</p>
+          <div class="refs"><span class="ref">&ldquo;So that we would not be outwitted by Satan&rdquo; — 2 Corinthians 2:11</span></div>
+        </div>
+      </div>
+      <p class="lede" style="margin-top:22px">His aim is never merely an argument. It is the destruction of trust, intimacy, family stability and witness: <strong>&ldquo;The thief comes only to steal and kill and destroy&rdquo; (John 10:10)</strong>. Satan wants spouses divided, deceived, ashamed and alone; Christ roots them in truth, joins them in covenant, teaches them to forgive and sends them together into His mission.</p>
+      <div class="hold">
+        <div class="h">
+          <b>Hold both truths: responsibility stays ours</b>
+          <span>Couples must not blame Satan for choices that belong to them. Temptation also grows from our own desires; Satan may suggest, accuse and exploit, but he does not remove human responsibility. Spiritual warfare must never become an excuse to avoid repentance.</span>
+          <div class="refs"><span class="ref">&ldquo;Each person is tempted when he is lured&hellip; by his own desire&rdquo; — James 1:14&ndash;15</span></div>
+        </div>
+        <div class="h">
+          <b>And hold this: Christ has already triumphed</b>
+          <span>Satan is not Christ&rsquo;s equal opposite. At the cross Christ disarmed the powers of darkness, so a couple rooted in Him does not fight for victory from fear — they learn to live from the victory already won. Truth answers deception, repentance closes doors, forgiveness breaks accusation, prayer and community refuse isolation.</span>
+          <div class="refs"><span class="ref">&ldquo;He disarmed the rulers and authorities&hellip; triumphing over them&rdquo; — Colossians 2:15</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
 
   <section class="section" id="pathway" aria-labelledby="pathway-h">
     <h2 id="pathway-h">The proposed pathway</h2>
@@ -312,6 +455,36 @@ footer .grace-logo{height:80px}
         <p style="margin-top:10px"><strong>Sandy and Katja would provide all the equipping tools</strong> for any mentor wishing to be involved in Steps to Freedom in Christ or the Proven ministry, so no one steps into these roles unprepared or unsupported.</p>
       </div>
     </div>
+  </section>
+
+  <section class="section" id="toolbox" aria-labelledby="toolbox-h">
+    <h2 id="toolbox-h">One pathway: how the wider Grace Marrieds toolbox fits together</h2>
+    <p class="sub">Rooted &amp; Restored is not a standalone fix. It is one part of a pathway in which each tool does a different job — grounding couples in truth, holding them in community, and bringing the right kind of help when the need goes deeper. Couples move along it in both directions: deeper help when trust is broken, and back into ordinary rhythms as they rebuild.</p>
+    <div class="toolgroups">
+      <div class="toolgroup">
+        <h3>Everyday rhythms</h3>
+        <p class="tg-sub">What keeps a marriage rooted week by week.</p>
+        <div class="tool"><b>Bible reading plans, such as The Bible Recap</b><span>A shared rhythm of hearing God&rsquo;s voice and understanding Scripture. Reading the same plan — together, or following it side by side and discussing it — aligns a couple&rsquo;s thinking with God&rsquo;s truth and gives them a common foundation for prayer, repentance, forgiveness and decisions.</span></div>
+        <div class="tool"><b>Couples dGroup</b><span>Belonging, friendship, prayer and regular discipleship among other couples — so no marriage tries to grow alone, and community can carry what two people cannot.</span></div>
+        <div class="tool"><b>Date nights</b><span>Protected time for friendship, delight and romance. Marriage is not only responsibilities, problems and parenting; it is a relationship to enjoy.</span></div>
+        <div class="tool"><b>Marriage retreats</b><span>Concentrated time away from ordinary pressures for teaching, reflection, prayer and reconnection.<span class="tag">Not in the 2027 programme — a possibility for 2028</span></span></div>
+      </div>
+      <div class="toolgroup">
+        <h3>Walking alongside</h3>
+        <p class="tg-sub">Personal guidance and practical tools.</p>
+        <div class="tool"><b>Mentorship</b><span>An experienced couple walking alongside — listening, encouraging, sharing wisdom and helping a couple apply biblical principles to their particular circumstances. In Rooted &amp; Restored this becomes companion, then rebuilding, mentoring.</span></div>
+        <div class="tool"><b>The Toolbox</b><span>The practical exercises collection couples use themselves or with mentors, turning good intentions into specific conversations and habits around talking and listening, disagreeing and repairing, money, home and family, and closeness, delight and future. The <strong>Toolkit</strong> is the master document holding the sixteen exercises.</span></div>
+      </div>
+      <div class="toolgroup">
+        <h3>Deeper healing</h3>
+        <p class="tg-sub">When ordinary marriage work is not the right first step — the ground Rooted &amp; Restored would hold together.</p>
+        <div class="tool"><b>Steps to Freedom in Christ</b><span>Helps a person become established in the identity they already have in Christ — truth, turning and transformation — addressing lies, bondage and patterns that undermine both the person and the marriage.</span></div>
+        <div class="tool"><b>Restorative Prayer</b><span>A prayerful referral option for those seeking healing and freedom, sitting alongside discipleship and any clinical support. It is prayer ministry, <strong>not counselling</strong>; training in it sits with Madeline Chabot.</span></div>
+        <div class="tool"><b>Proven Ministries</b><span>Structured, confidential discipleship and community for sexual sin and addiction, with parallel support for affected spouses — patterns ordinary marriage enrichment cannot safely carry.</span></div>
+        <div class="tool"><b>Counselling</b><span>Licensed clinical assessment and care where there is trauma, addiction, betrayal, abuse or mental-health difficulty — needs beyond the competence of mentors and ministry volunteers, signposted by Doug and Meg (for example Covenant Community Care, without claiming specialist expertise for a general service).</span></div>
+      </div>
+    </div>
+    <p class="synthesis">In short: <strong>the Bible grounds couples in truth; dGroup gives them community; date nights nurture delight; retreats create space; mentors walk alongside; the Toolbox equips; Steps establishes identity in Christ; Restorative Prayer supports healing; Proven Ministries addresses sexual brokenness; and counselling provides clinical care.</strong> Rooted &amp; Restored simply holds the deeper end of that pathway together, discreetly and in the right order, until a couple can return to the ordinary rhythms.</p>
   </section>
 
   <div class="band" id="guardrails">
